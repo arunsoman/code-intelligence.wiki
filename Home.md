@@ -6,7 +6,6 @@ Reps, Horwitz & Sagiv — Precise Interprocedural Dataflow Analysis via Graph Re
 Cousot & Cousot — Abstract Interpretation (POPL 1977) | Sound approximation of program semantics through abstract domains and fixpoints | Derive ranges, possible states and properties under explicit assumptions
 Calcagno et al. — Compositional Shape Analysis by Means of Bi-Abduction (POPL 2009; journal version 2011) | Compositional inference of heap-related procedure specifications | Inform reusable function summaries and modular analysis
 
-</div></div></div><p><strong><span>The first vertical slice should be the </span><code dir="ltr">authorize()</code><span> anomaly family.</span></strong><span> It exercises extraction, delegation, contracts, uncertainty and counterexamples before we invest in the complete hierarchy. The LLM remains responsible for readable labels; the analysis determines the recorded behavior and evidence strength.</span></p></body></html>I found a useful implementation-oriented collection. **The strongest approach combines program analysis, specification inference, concept discovery and targeted execution testing.** Naming research helps detect suspicious code, but cannot establish whether business functionality is correct.
 
 These are primary papers and author/institutional sources. This is a screened research shortlist—not yet a full reproduction of their algorithms.
 
